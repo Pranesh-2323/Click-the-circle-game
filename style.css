@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #282c34;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+h1 {
+  margin-top: 20px;
+}
+#gameArea {
+  position: relative;
+  margin: 20px auto;
+  width: 400px;
+  height: 400px;
+  background: #444;
+  border-radius: 10px;
+  overflow: hidden;
+}
+#circle {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  background: #61dafb;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: top 0.3s, left 0.3s;
+}
+p {
+  font-size: 20px;
+}
